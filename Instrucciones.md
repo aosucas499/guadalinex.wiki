@@ -5,10 +5,12 @@
 2. Configurar la bios del dispositivo para que arranque desde el usb. (compatible con sistemas EFI)
 
 3. Pulsar en la primera opción que aparece en el grub "EducaANDOS dre unofficial"
+![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/educaandos_grub.png)
 
 4. Cuando arranque el sistema, use el usuario "admin" y contraseña "root".
 
 5. Dirígase al menú aplicaciones, herramientas del sistema y pulse en "Instalación del sistema".
+![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/educaandos_install.png)
 
 6. Aparecerá una terminal que pedirá la contraseña del usuario "admin", introduzca la contraseña "root" y pulse la tecla "Enter".
 
