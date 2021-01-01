@@ -22,5 +22,7 @@
 
 11. Desconecte el usb del PC y enciéndalo, sino ha habido ningún fallo debería de tener el sistema EducaAndOS instalado en su sistema.
 
+12. Cualquier error no dude en comunicarlo en el siguiente apartado [issues](https://github.com/aosucas499/guadalinex/issues)
+
 
 
