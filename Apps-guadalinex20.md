@@ -14,17 +14,17 @@ Aplicaciones para instalar en EducaAndOS:
 
   ### USO
   
-    sudo apt update -y
+   ` sudo apt update -y`
 
-    sudo apt install git
+    `sudo apt install git`
 
-    cd ~ 
+    `cd ~ `
 
-    git clone https://github.com/aosucas499/guadalinex.git
+    `git clone https://github.com/aosucas499/guadalinex.git`
 
-    cd guadalinex
+    `cd guadalinex`
     
-    chmod +x apps-guadalinex-20
+    `chmod +x apps-guadalinex-20`
 
-    ./apps-guadalinex-20
+    `./apps-guadalinex-20`
 
