@@ -13,10 +13,6 @@ Aplicaciones para instalar en EducaAndOS:
 + Drivers pizarras Promethean y aplicación ActivInspire
 
   ### USO
-  
-   ` sudo apt update -y`
-
-    `sudo apt install git`
 
     `cd ~ `
 
