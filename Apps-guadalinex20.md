@@ -1,7 +1,16 @@
 
 ## apps-guadalinex-20
 
-Aplicación para instalar en EducaAndOS: repositorios Ubuntu 20.04, apagado automático, drivers pizarras promethean, docker...
+Aplicaciones para instalar en EducaAndOS: 
+
++ Repositorios Ubuntu 20.04 
++ Docker
++ Apagado automático a las 14:01 L-V
++ Corrección de hora en equipos conectados por wifi
++ Aplicación Openboard
++ Navegador Chrome a la última versión
++ Aplicación blinklearning - Usado en libros de Oxford y otras editoriales
++ Drivers pizarras Promethean y aplicación ActivInspire
 
   ### USO
   
