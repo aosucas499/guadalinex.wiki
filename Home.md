@@ -6,7 +6,10 @@ Este proyecto consta de los scripts para generar el sistema y la ISO de EducanAn
 
 Enlace: [link](https://bit.ly/2WZXspB)
 
-Instrucciones: [wiki](https://github.com/aosucas499/guadalinex/wiki/Instrucciones)
+Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/wiki/Instalación)
+
+### Scripts para generar el sistema (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
+
 
 
 
