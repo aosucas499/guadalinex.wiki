@@ -10,6 +10,10 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 ### Scripts para generar el sistema (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
 
+## apps-guadalinex-20
+
+Aplicaciones para instalar en EducaAndOS: 
+
 
 
 
