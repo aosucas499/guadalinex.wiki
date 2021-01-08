@@ -8,6 +8,8 @@ Enlace: [link](https://bit.ly/2WZXspB)
 
 Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/wiki/Instalación)
 
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/educaandos_install.png)
+
 
 
 **apps-guadalinex-20**
