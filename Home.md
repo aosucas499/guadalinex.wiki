@@ -8,11 +8,16 @@ Enlace: [link](https://bit.ly/2WZXspB)
 
 Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/wiki/Instalación)
 
-**Scripts para generar el sistema** (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
+
 
 **apps-guadalinex-20**
 
-Aplicaciones para instalar en EducaAndOS: [aquí](https://github.com/aosucas499/guadalinex/wiki/Apps-guadalinex20) 
+- Aplicaciones para instalar en EducaAndOS: [aquí](https://github.com/aosucas499/guadalinex/wiki/Apps-guadalinex20)
+
+- Drivers Pizarras Promethean [aquí](https://github.com/aosucas499/guadalinex/wiki/Promethean)
+
+
+**Scripts para generar el sistema** (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
 
 
 
