@@ -18,6 +18,8 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 - Drivers Pizarras Promethean [aquí](https://github.com/aosucas499/guadalinex/wiki/Promethean)
 
+![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/VirtualBox_guadalinex%2020.png)
+
 
 **Scripts para generar el sistema** (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
 
