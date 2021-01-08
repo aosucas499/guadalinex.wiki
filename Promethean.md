@@ -31,3 +31,5 @@
 7. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/VirtualBox_guadalinex%2020_4.png)
+
+![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/promethean_detected.png)
