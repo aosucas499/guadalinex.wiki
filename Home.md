@@ -1,6 +1,6 @@
 # Bienvenido a la wiki de EducaAndOS versión no oficial.
 
-Este proyecto consta de los scripts para generar el sistema y la ISO de EducanAndOS que la administración aún no ha suministrado.
+Este proyecto consta de los scripts para generar el sistema y la ISO de EducanAndOS que la administración aún no ha suministrado. También incluye una aplicación para añadir aplicaciones y mejoras al sistema.
 
 **ISO - versión no oficial**
 
