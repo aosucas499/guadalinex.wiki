@@ -32,4 +32,4 @@
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/VirtualBox_guadalinex%2020_4.png)
 
-![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/promethean_detected.png)
+![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/promethean_detected.png)
