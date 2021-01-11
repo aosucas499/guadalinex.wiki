@@ -1,0 +1,27 @@
+### Instalación 
+
+1. Abrimos una terminal y ejecutamos el siguiente código en orden:
+
+    `git clone https://github.com/aosucas499/guadalinex.git`
+
+    `cd guadalinex`
+    
+    `chmod +x apps-guadalinex-20`
+
+    `./apps-guadalinex-20`
+
+2. Seleccionamos la opción de la imagen y pulsamos "Aceptar"
+
+3. La terminal pedirá contraseña de administrador, en mi caso el usuario se llama "admin" y la contraseña es "root". Use la contraseña de su usuario del sistema "EducaAndOS no oficial"
+
+4. Cuando acabe el proceso, que tomará un rato, dependiendo de su conexión a Internet y el procesamiento del PC, reinicie el equipo. 
+
+5. Los sistemas que usan escritorio Gnome 3.2x, como Ubuntu 20.04 o EducaAndOS, no muestran el icono de la esquina en la que observar si la pizarra ha sido conectada o no, pero sabrá que la aplicación se ha iniciado al ver la barra lateral de herramientas de Smartboard. 
+
+6. Para solucionar el problema del icono, se han generado dos entradas en el menú de aplicaciones, una para orientar la pizarra y otra el panel de control para comprobar si la pizarra está conectada.
+Observe en las imágenes La localización de dichas aplicaciones.
+
+7. La aplicación se ejecuta automáticamente al iniciar sesión en el sistema, no necesita lanzarla, pero si necesita recargarla, puede localizarla, como observa en la imagen, en el menú de aplicaciones. Cerrará la ultima instancia y la volverá a ejecutar.
+
+8. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
+
