@@ -23,7 +23,7 @@ Observe en las imágenes La localización de dichas aplicaciones.
 
 7. La aplicación se ejecuta automáticamente al iniciar sesión en el sistema, no necesita lanzarla, pero si necesita recargarla, puede localizarla, como observa en la imagen, en el menú de aplicaciones. Cerrará la ultima instancia y la volverá a ejecutar.
 
-8. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
+8. La imagen docker se ha generado sin incluir la aplicación smartnotebook, ya que hace que la imagen ocupe mucho, necesita licencia y dependencias antiguas como flash y sobretodo es recomendable usar otras aplicaciones más actuales como Openboard.
 
-9. La imagen docker se ha generado sin incluir la aplicación smartnotebook, ya que hace que la imagen ocupe mucho, necesita licencia y sobretodo es recomendable usar otras aplicaciones más actuales como Openboard.
+9. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
 
