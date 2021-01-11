@@ -22,5 +22,7 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 - Drivers Pizarras Smartboard [aquí](https://github.com/aosucas499/guadalinex/wiki/Smartboard)
 
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020_9.png)
+
 
 **Scripts para generar el sistema** (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
