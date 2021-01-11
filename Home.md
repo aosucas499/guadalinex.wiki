@@ -18,7 +18,7 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 - Drivers Pizarras Promethean [aquí](https://github.com/aosucas499/guadalinex/wiki/Promethean)
 
-![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/VirtualBox_guadalinex%2020.png)
+![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020.png)
 
 - Drivers Pizarras Smartboard [aquí](https://github.com/aosucas499/guadalinex/wiki/smartboard)
 
