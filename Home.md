@@ -16,9 +16,11 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 - Aplicaciones para instalar en EducaAndOS: [aquí](https://github.com/aosucas499/guadalinex/wiki/Apps-guadalinex20)
 
+![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020.png)
+
 - Drivers Pizarras Promethean [aquí](https://github.com/aosucas499/guadalinex/wiki/Promethean)
 
-![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020.png)
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020_4.png)
 
 - Drivers Pizarras Smartboard [aquí](https://github.com/aosucas499/guadalinex/wiki/Smartboard)
 
