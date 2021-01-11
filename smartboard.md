@@ -25,3 +25,5 @@ Observe en las imágenes La localización de dichas aplicaciones.
 
 8. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
 
+9. La imagen docker se ha generado sin incluir la aplicación smartnotebook, ya que hace que la imagen ocupe mucho, necesita licencia y sobretodo es recomendable usar otras aplicaciones más actuales como Openboard.
+
