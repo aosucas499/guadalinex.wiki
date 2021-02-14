@@ -12,6 +12,11 @@ Aplicaciones para instalar en EducaAndOS:
 + Aplicación blinklearning - Usado en libros de Oxford y otras editoriales
 + Drivers pizarras Promethean y aplicación ActivInspire [Instrucciones](https://github.com/aosucas499/guadalinex/wiki/Promethean)
 + Drivers pizarras Smartboard, incluida SB480 [Instrucciones](https://github.com/aosucas499/guadalinex/wiki/Smartboard)
++ Aplicación Blinklearning
++ Aplicación Editorial SM
++ Aplicación Editorial Santillana
++ Aplicación Gparted
++ Aplicación Kazam, grabador escritorio
 
 
   ### USO
