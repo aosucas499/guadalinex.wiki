@@ -37,5 +37,5 @@ Observe en las imágenes la localización de dichas aplicaciones.
 
 8. La imagen docker se ha generado sin incluir la aplicación smartnotebook, ya que hace que la imagen ocupe mucho, necesita licencia así como dependencias antiguas que ralentizan el sistema (flash, audio) y sobretodo es recomendable usar otras aplicaciones más actuales como Openboard.
 
-9. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
+9. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/smartdre/issues).
 
