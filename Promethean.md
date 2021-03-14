@@ -28,7 +28,7 @@
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020_3.png)
 
-7. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/guadalinex/issues).
+7. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/activdre/issues).
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020_4.png)
 
