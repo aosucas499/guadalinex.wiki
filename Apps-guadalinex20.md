@@ -28,4 +28,4 @@ Aplicaciones para instalar en EducaAndOS:
 
     `./apps-guadalinex-20`
 
-![](https://github.com/aosucas499/guadalinex/blob/main/promethean/imagenes/VirtualBox_guadalinex%2020.png)
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020.png)
