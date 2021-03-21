@@ -12,6 +12,7 @@ Aplicaciones para instalar en EducaAndOS:
 + Aplicación blinklearning - Usado en libros de Oxford y otras editoriales
 + Drivers pizarras Promethean y aplicación ActivInspire [Instrucciones](https://github.com/aosucas499/guadalinex/wiki/Promethean)
 + Drivers pizarras Smartboard, incluida SB480 [Instrucciones](https://github.com/aosucas499/guadalinex/wiki/Smartboard)
++ HGR-Sigala Server
 + Aplicación Editorial SM
 + Aplicación Editorial Santillana
 + Aplicación Gparted
@@ -37,6 +38,5 @@ Aplicaciones para instalar en EducaAndOS:
     chmod +x apps-educaandos
     
     ./apps-educaandos
-
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020.png)
