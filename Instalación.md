@@ -26,6 +26,10 @@
 
 8. En el apartado "usuarios" cree su usuario con el nombre y contraseña que prefiera, al terminar la instalación el usuario "admin" será eliminado y el usuario creado en este apartado será el usuario único del sistema con privilegios de administrador.
 
+**AVISO**
+
+ Si usa como nombre de usuario "usuario", perderá los privilegios de administrador "root". No es posible usar como nuevo nombre de usuario "admin" ya que es el usuario predeterminado de la instalación.
+
 ![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/educaandos_users.png)
 
 9. Por último en el apartado "resumen", compruebe que todo está como desea y pulse en instalar.
