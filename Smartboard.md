@@ -39,3 +39,6 @@ Observe en las imágenes la localización de dichas aplicaciones.
 
 9. Cualquier fallo o duda no dude en escribir [aquí](https://github.com/aosucas499/smartdre/issues).
 
+Si tienes problemas para descargar la imagen Docker en tu centro, puedes seguir [este tutorial](https://github.com/aosucas499/guadalinex/wiki/Descargar-docker-y-llevar-a-otro-equipo) para llevarte la imagen descargada desde casa al centro.
+
+
