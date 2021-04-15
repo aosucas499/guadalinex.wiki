@@ -1,10 +1,10 @@
 El portátil HP Probook 455 g7 suministrado en los centros educativos de la Junta de Andalucía presenta problemas en el instalador normal de EducaAndOS + Plus - versión no oficial, probablemente por la tarjeta gráfica AMD. En el siguiente enlace hay un archivo .ISO para grabar en un USB de al menos 8Gb utilizando el programa [Etcher](https://www.balena.io/etcher/) e instalar una copia del sistema utilizando Clonezilla.
 
-Descarga directa:
+### Descarga directa:
 
 [Enlace ISO](https://bit.ly/3e9FBov)
 
-Enlaces torrent: 
+### Enlaces torrent: 
 
 [Magnet link](https://tinyurl.com/v6ffat7n) 
 
