@@ -3,7 +3,7 @@ El portátil HP Probook 455 g7 suministrado en los centros educativos de la Junt
 [Enlace ISO](https://bit.ly/3e9FBov)
 
 Enlace torrent
-[Magnet link](magnet:?xt=urn:btih:ac60677d2cd2cef08561375238cb4fe89ce14a70&dn=clonezilla-live-hp-probook-educaAndOSplus.iso&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80]
+[Magnet link](magnet:?xt=urn:btih:ac60677d2cd2cef08561375238cb4fe89ce14a70&dn=clonezilla-live-hp-probook-educaAndOSplus.iso&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80)
 
 Es muy fácil de instalar: 
 
