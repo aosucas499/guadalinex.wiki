@@ -10,6 +10,8 @@ El portátil HP Probook 455 g7 suministrado en los centros educativos de la Junt
 
 [Archivo .torrent](https://github.com/aosucas499/guadalinex/raw/main/src/clonezilla-live-hp-probook-educaAndOSplus.torrent)
 
+### Instrucciones de instalación
+
 Es muy fácil de instalar: 
 
 1. Conectar el USB en el portátil HP y configurar el arranque de la BIOS si presenta algún problema.
