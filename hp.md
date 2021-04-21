@@ -6,17 +6,6 @@ Esta versión ha sido generada clonando un portátil HP con clonezilla, desde la
 
 [Enlace ISO versión unofficial plus](https://bit.ly/3e9FBov)
 
-### Enlaces torrent: 
-
-[Magnet link - versión unofficial plus](https://tinyurl.com/v6ffat7n) 
-
-[Archivo .torrent - versión unofficial plus](https://github.com/aosucas499/guadalinex/raw/main/src/clonezilla-live-hp-probook-educaAndOSplus.torrent)
-
-[Magnet link - versión oficial](https://tinyurl.com/47rwjyte) 
-
-[Archivo .torrent - versión oficial](https://github.com/aosucas499/guadalinex/raw/main/src/clonezilla-live-hp-probook-educaAndOS.torrent)
-
-
 
 ### Instrucciones de instalación
 
