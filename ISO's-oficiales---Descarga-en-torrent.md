@@ -1,0 +1,9 @@
+Dado que algunos centros educativos no tienen servidor de contenidos y que es recomendable dejar los portátiles de fábrica con el sistema EducaAndOS oficial al finalizar cada curso escolar, en el grupo de Telegram, ["Coordinación TDE Andalucía"](http://t.me/coordinacionTicAndalucia) hemos desarrollado copias de seguridad con [Clonezilla](https://clonezilla.org/downloads.php) y distrubuidos a través de la red P2P Torrent, para usar en los distintos modelos de los portátiles suministrados a los centros en el curso 2020/2021. 
+
+## ISO - Modelo HP Probook 455 g7- 
+[Enlace Torrent](https://github.com/aosucas499/guadalinex/raw/main/src/educaAndOS-hp-probook-455-g7-clonezilla-backup.iso.torrent)
+
+![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/IMG_20210421_172620.jpg)
+
+
+
