@@ -6,4 +6,5 @@ Dado que algunos centros educativos no tienen servidor de contenidos y que es re
 ![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/IMG_20210421_172620.jpg)
 
 
-
+## ISO - Modelo Dell- 
+[Enlace Torrent](https://github.com/aosucas499/guadalinex/raw/main/src/newDell-EducaAndOS_Official_2021-04-11.iso.torrent)
