@@ -1,8 +1,8 @@
 ### Instalación 
 
-1. Seleccionamos la opción de la imagen y pulsamos "Aceptar"
+1. Abrimos la aplicación apps-guadalinex-20, y en el recuadro de la derecha, seleccionamos la opción de la imagen y pulsamos "Aceptar"
 
-![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020_5.png)
+![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/Captura%20de%20pantalla%20de%202021-05-10%2017-52-32.png)
 
 2. La terminal pedirá contraseña de administrador, en mi caso el usuario se llama "admin" y la contraseña es "root". Use la contraseña de su usuario del sistema "EducaAndOS no oficial"
 
