@@ -1,10 +1,12 @@
-# Bienvenido a la wiki de EducaAndOS versión no oficial.
+# Bienvenido a la wiki de EducaAndOS PLUS versión no oficial.
 
 Este proyecto consta de los scripts para generar el sistema y la ISO de EducanAndOS que la administración aún no ha suministrado. También incluye una aplicación para añadir aplicaciones y mejoras al sistema.
 
-**ISO - versión no oficial**
+La ISO permite instalar el sistema como una distribución Ubuntu, pudiendo seleccionar diferentes opciones para la instalación, como por ejemplo instalar junto a otro sistema operativo.
 
-Enlace: [link](https://bit.ly/2WZXspB)
+**ISO - versión no oficial plus**
+
+Enlace: [link](http://bit.ly/3vXx7ZE)
 
 Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/wiki/Instalación)
 
@@ -14,7 +16,7 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 **apps-guadalinex-20**
 
-- Aplicaciones para instalar en EducaAndOS: [aquí](https://github.com/aosucas499/guadalinex/wiki/Apps-guadalinex20)
+- Aplicaciones para instalar en EducaAndOS. 
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020.png)
 
