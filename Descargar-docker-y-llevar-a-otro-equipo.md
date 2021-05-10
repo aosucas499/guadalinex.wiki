@@ -1,4 +1,4 @@
-Si tienes problemas en el equipo conectado a la pizarra para descargar el docker (paquete que contiene los drivers y programas smartboard) puede descargarlo en otro dispositivo con una conexión a Internet mejor y llevarlo al centro. Los pasos a seguir son los siguientes:
+Si tienes problemas en el equipo conectado a la pizarra para descargar el docker (paquete que contiene los drivers y programas smartboard) puedes descargarlo en otro dispositivo con una conexión a Internet mejor y llevarlo al centro. Los pasos a seguir son los siguientes:
 
 1. Ejecuta la aplicación [apps-guadalinex-20](https://github.com/aosucas499/guadalinex/wiki/Apps-guadalinex20) y selecciona la opción "Instalar Docker". Cuando la instalación finalice no olvides reiniciar el sistema.
 
