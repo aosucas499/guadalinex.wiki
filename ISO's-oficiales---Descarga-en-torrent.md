@@ -13,7 +13,7 @@ Dado que algunos centros educativos no tienen servidor de contenidos y que es re
 [Enlace Torrent en proceso]
 
 ## ISO - Modelo HP Probook 250 g4- 
-[Enlace Torrent en proceso]
+[Enlace torrent] (https://github.com/aosucas499/guadalinex/raw/main/src/New_HP_250_G7_EducaAndOS_clonezilla-live-.iso.torrent)
 
 ![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/IMG_20210510_182957.jpg)
 
