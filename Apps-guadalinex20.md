@@ -5,7 +5,7 @@ Aplicaciones para instalar en EducaAndOS:
 
 + Repositorios Ubuntu 20.04 
 + Docker
-+ Apagado automático a las 14:01 L-V
++ Apagado automático a la hora que se le indique de lunes a viernes.
 + Corrección de hora en equipos conectados por wifi
 + Aplicación Openboard
 + Navegador Chrome a la última versión
@@ -17,6 +17,7 @@ Aplicaciones para instalar en EducaAndOS:
 + Aplicación Editorial Santillana
 + Aplicación Gparted
 + Aplicación Kazam, grabador escritorio
++ Actualizar kernel del sistema (para pruebas)
 
 Instalado en la versión "PLUS"  y autoactualizable con futuros cambios, se quedará instalada en el menú aplicaciones, herramientas del sistema.
 
