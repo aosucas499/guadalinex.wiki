@@ -21,3 +21,7 @@ Aplicaciones para instalar en EducaAndOS:
 Instalado en la versión "PLUS"  y autoactualizable con futuros cambios, se quedará instalada en el menú aplicaciones, herramientas del sistema.
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020.png)
+
+## No me autoactualiza la aplicación con los nuevos cambios
+
+Borra la carpeta guadalinex que se en la carpeta personal de tu usuario y vuelve a lanzar la aplicación desde el menú aplicaciones y "herramientas del sistema". La aplicación se actualizará a la última versión.
