@@ -24,4 +24,4 @@ Instalado en la versión "PLUS"  y autoactualizable con futuros cambios, se qued
 
 ## No me autoactualiza la aplicación con los nuevos cambios
 
-Borra la carpeta guadalinex que se en la carpeta personal de tu usuario y vuelve a lanzar la aplicación desde el menú aplicaciones y "herramientas del sistema". La aplicación se actualizará a la última versión.
+Borra la carpeta "guadalinex" que se en la carpeta personal de tu usuario y vuelve a lanzar la aplicación desde el menú aplicaciones y "herramientas del sistema". La aplicación se actualizará a la última versión.
