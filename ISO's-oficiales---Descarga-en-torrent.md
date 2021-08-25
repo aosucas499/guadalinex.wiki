@@ -15,6 +15,8 @@ Dado que algunos centros educativos no tienen servidor de contenidos y que es re
 ## ISO - Modelo HP Probook 250 g7- 
 [Enlace torrent](https://github.com/aosucas499/guadalinex/raw/main/src/New_HP_250_G7_EducaAndOS_clonezilla-live-.iso.torrent)
 
+Esta versión hay que grabarla en el usb con la aplicación [Ventoy](https://www.ventoy.net/en/index.html) en lugar de [Etcher.](https://www.balena.io/etcher/)
+
 ![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/IMG_20210510_182957.jpg)
 
 
