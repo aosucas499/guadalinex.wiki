@@ -15,6 +15,8 @@ Aplicaciones para instalar en EducaAndOS:
 + HGR-Sigala Server
 + Aplicación Editorial SM
 + Aplicación Editorial Santillana
++ Aplicación Editorial MacMillan Education Everywhere
++ Aplicación Blinklearning (Oxford y otras)
 + Aplicación Gparted
 + Aplicación Kazam, grabador escritorio
 + Actualizar kernel del sistema (para pruebas)
