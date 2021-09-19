@@ -10,11 +10,11 @@
 
 3. Cuando acabe el proceso, que tomará un rato, dependiendo de su conexión a Internet y el procesamiento del PC, reinicie el equipo. 
 
-4. Los sistemas que usan escritorio Gnome 3.2x, como Ubuntu 20.04 o EducaAndOS, no muestran el icono de la esquina en la que observar si la pizarra ha sido conectada o no, pero sabrá que la aplicación se ha iniciado al ver la barra lateral de herramientas de Smartboard. 
+4. Los sistemas que usan escritorio Gnome 3.2x, como Ubuntu 20.04 o EducaAndOS, no muestran el icono de la esquina en la que observar si la pizarra ha sido conectada o no, pero ya ha sido solucionado como puede ver en las imágenes y se carga el icono de SmartDrivers. 
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020_7.png)
 
-5. Para solucionar el problema del icono, se han generado dos entradas en el menú de aplicaciones, una para orientar la pizarra y otra el panel de control para comprobar si la pizarra está conectada.
+5. Se han generado dos entradas en el menú de aplicaciones, una para orientar la pizarra y otra el panel de control.
 Observe en las imágenes la localización de dichas aplicaciones.
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020_8.png)
