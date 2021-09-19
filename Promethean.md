@@ -2,7 +2,7 @@
 
 1. Seleccionamos la opción de la imagen y pulsamos "Aceptar"
 
-![](https://github.com/aosucas499/guadalinex/blob/main/imágenes/VirtualBox_guadalinex%2020.png)
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/instalar%20promethean.png)
 
 2. La terminal pedirá contraseña de administrador, en mi caso el usuario se llama "admin" y la contraseña es "root". Use la contraseña de su usuario del sistema "EducaAndOS no oficial"
 
