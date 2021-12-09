@@ -9,6 +9,8 @@ Dado que algunos centros educativos no tienen servidor de contenidos y que es re
 ## ISO - Modelo Dell- 
 [Enlace Torrent](https://github.com/aosucas499/guadalinex/raw/main/src/newDell-EducaAndOS_Official_2021-04-11.iso.torrent)
 
+![](https://github.com/aosucas499/guadalinex/raw/main/im%C3%A1genes/dell.jpg)
+
 ## ISO - Modelo TTL- 
 [Enlace Torrent en proceso]
 
