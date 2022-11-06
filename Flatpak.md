@@ -6,7 +6,7 @@ Flatpak,  es:
 - Las aplicaciones que utilizan Flatpak necesitan permiso del usuario para controlar dispositivos de hardware o acceder a los archivos del usuario.
 - Por tanto hay que instalar las aplicaciones preferentemente con nuestro usuario con derechos "root".
 
-** Tiene la ventaja de instalar aplicaciones que no van a interferir con futuras actualizaciones del sistema oficial.**
+**Tiene la ventaja de instalar aplicaciones que no van a interferir con futuras actualizaciones del sistema oficial.**
 
 Estos son los pasos:
 
