@@ -28,5 +28,9 @@ Instrucciones de instalación: [wiki](https://github.com/aosucas499/guadalinex/w
 
 ![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/VirtualBox_guadalinex%2020_9.png)
 
+- Añadir aplicaciones flatpak (no interfieren en el sistema) al centro de software de Educaand [aquí](https://github.com/aosucas499/guadalinex/wiki/Flatpak)
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak4.png)
+
 
 **Scripts para generar el sistema** (no necesarios para instalar el sistema) [aquí](https://github.com/aosucas499/guadalinex/wiki/Scripts)
