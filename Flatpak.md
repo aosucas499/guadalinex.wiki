@@ -6,6 +6,31 @@ Flatpak,  es:
 - Las aplicaciones que utilizan Flatpak necesitan permiso del usuario para controlar dispositivos de hardware o acceder a los archivos del usuario.
 - Por tanto hay que instalar las aplicaciones preferentemente con nuestro usuario con derechos "root".
 
+** Tiene la ventaja de instalar aplicaciones que no van a interferir con futuras actualizaciones del sistema oficial.**
+
 Estos son los pasos:
 
-1. Abrimos la app-guadalinex-20:
+1. Abrimos la app-guadalinex-20 e instalamos como se observa en la imagen.
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak1.png)
+
+2. Este paso es opcional pero si no pulsamos en "Sí", tendremos el motor de flatpak instalado pero no nos saldrán las aplicaciones en el centro de Software de Educaandos como observaremos en los siguientes puntos. Pulsamos en "Sí"
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak2.png)
+
+3. Reiniciamos el sistema.
+
+4. Abrimos en centro de software de Educaandos y observaremos que tenemos una gran cantidad de nuevas aplicaciones en cada sección.
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak6.png)
+
+
+5. Elegimos por secciones la aplicación deseada o utilizamos el icono de la "lupa" para buscar.
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak3.png)
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak4.png)
+
+6. Una vez seleccionada la app a instalar pulsamos en instalar y al finalizar la tendremos en nuestro menú de aplicaciones.
+
+![](https://github.com/aosucas499/guadalinex/blob/main/im%C3%A1genes/flatpak5.png)
