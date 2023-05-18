@@ -8,7 +8,13 @@ Flatpak,  es:
 
 **Tiene la ventaja de instalar aplicaciones que no van a interferir con futuras actualizaciones del sistema oficial.**
 
-Estos son los pasos:
+Previamente establece la contraseña root del sistema, que se borrará al reiniciar el sistema pero que te servirá para instalar estás apps. En la terminal instroduce:
+
+`sudo passwd root`
+
+Introduce dos veces la contraseña a utilizar posteriormente cuanto te pida la contraseña administrador, yo suelo usar la contraseña admin o root.
+
+Una vez hecho lo anterior estos son los pasos:
 
 1. Abrimos la app-guadalinex-20 e instalamos como se observa en la imagen.
 
